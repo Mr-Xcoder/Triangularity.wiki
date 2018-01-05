@@ -1,4 +1,4 @@
-Note that **n** represents the only argument of a function of arity 1, **a** and **b** represent the arguments of function of arity 2. Here is a list of Triangularity commands (there are still some to be added, WIP):
+Note that **n** represents the only argument of a function of arity 1, **a** and **b** represent the arguments of function of arity 2. Here is a list of Triangularity commands:
 
 Symbol|Function|Notes / Usage Rules
 ------|--------|---------------------
@@ -9,11 +9,11 @@ Symbol|Function|Notes / Usage Rules
 `!`|Logical negation of **n**.| –
 `r`|List the integers in the range **[b, a)**.| –
 `E`|Evaluate **n**. `eval()` in Python. | –
-`I`|Input at index **n**.|0-based, modular.
+`I`|Input at index **n**.| Modular, 0-based.
 `S`|Switch to the other stack.| –
-`>`|**1** if **b > a**, else **0**.| –
-`<`|**1** if **b < a**, else **0**.| –
-`=`|**1** if **b = a**, else **0**.| –
+`>`|Check whether **b > a**.| –
+`<`|Check whether **b < a**.| –
+`=`|Check whether **b** equals **a**.| –
 `+`|Addition. Return **a + b**.| –
 `_`|Negative. Return **- n**.| –
 `/`|Division. Return **b / a**.| –
@@ -21,7 +21,21 @@ Symbol|Function|Notes / Usage Rules
 <code>`</code>|Cast to string. Return **str(n)**.| –
 `L`|Length. Return **len(n)**.| –
 `W`|Wrap stack to an array. Return **[stack]**.| –
+`w`|Wrap into an array. Return **[n]**.| –
 `a`|Append the top of the active stack to the other stack.| –
 `s`|Swap. Push **b, a**.| –
 `R`|Reverse. Push **n** reversed.| –
-
+`^`|Exponentiation. Push **b<sup>a</sup>**.| –
+`h`|Head. Return `b[:a % len(b)]`.| Modular, 0-based.
+`t`|Tail. Return `b[a % len(b):]`.| Modular, 0-based.
+`u`|Sum. Return the sum of **n**.| –
+`O`|Sort. Return an ordered version of **n**.| –
+`m`|Indexing. Return `b[a % len(b)]`.| Modular, 0-based.
+`l`|Return the indices of **b** where **a** occurs. | 0-based.
+`D`|Duplicate. Push **n, n**.| –
+`d`|Divisors.| Only includes positive divisors.
+`p`|Check whether **n** is prime.| –
+`J`|Join **a** with separator **b**.| –
+`C`|Count the occurrences of **b** in **a**.| –
+`c`|Chr (from ASCII value to character). Push **chr(n)**.| Uses Python's built-in.
+`c`|Ord (from character to ASCII value). Push **chr(n)**.| Uses Python's built-in.
