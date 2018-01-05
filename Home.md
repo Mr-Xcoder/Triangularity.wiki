@@ -1,0 +1,1 @@
+Welcome to the wiki! Triangularity is a minimalistic esolang, without any kind of loops (for now), and which is intended to solve easy arithmetic or string manipulation challenges.
