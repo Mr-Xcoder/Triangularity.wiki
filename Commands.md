@@ -38,4 +38,4 @@ Symbol|Function|Notes / Usage Rules
 `J`|Join **a** with separator **b**.| –
 `C`|Count the occurrences of **b** in **a**.| –
 `c`|Chr (from ASCII value to character). Push **chr(n)**.| Uses Python's built-in.
-`c`|Ord (from character to ASCII value). Push **chr(n)**.| Uses Python's built-in.
+`o`|Ord (from character to ASCII value). Push **chr(n)**.| Uses Python's built-in.
