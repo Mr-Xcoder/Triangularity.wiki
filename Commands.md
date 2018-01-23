@@ -10,7 +10,6 @@ Symbol|Function|Notes / Usage Rules
 `r`|List the integers in the range **[b, a)**.| –
 `E`|Evaluate **n**. `eval()` in Python. | –
 `I`|Input at index **n**.| Modular, 0-based.
-`S`|Switch to the other stack.| –
 `>`|Check whether **b > a**.| –
 `<`|Check whether **b < a**.| –
 `=`|Check whether **b** equals **a**.| –
@@ -22,7 +21,6 @@ Symbol|Function|Notes / Usage Rules
 `L`|Length. Return **len(n)**.| –
 `W`|Wrap stack to an array. Return **[stack]**.| –
 `w`|Wrap into an array. Return **[n]**.| –
-`a`|Append the top of the active stack to the other stack.| –
 `s`|Swap. Push **b, a**.| –
 `R`|Reverse. Push **n** reversed.| –
 `^`|Exponentiation. Push **b<sup>a</sup>**.| –
