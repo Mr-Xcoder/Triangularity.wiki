@@ -12,4 +12,6 @@
 @}...
 ```
 
+**Details:** For each element in the given object, create a separate stack containing that element only and apply the given code. Once the execution finished, it appends the top of the created stack to a list. After each element is handled, the list is appended to the main stack.
+
 **Note that the command `M` is currently not compatible with the current version on TIO.**
