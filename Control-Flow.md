@@ -12,4 +12,6 @@
 @}...
 ```
 
+[Try it online!](https://tio.run/##KynKTMxLL81JLMosqfz/X09PU0@PS8/T1VePy6FWT0/v//9oUx0FIx0F81gA "Triangularity – Try It Online")
+
 **Details:** For each element in the given object, create a separate stack containing that element only and apply the given code. Once the execution finished, it appends the top of the created stack to a list. After each element is handled, the list is appended to the main stack.
