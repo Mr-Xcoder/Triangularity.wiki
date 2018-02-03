@@ -15,3 +15,15 @@
 [Try it online!](https://tio.run/##KynKTMxLL81JLMosqfz/X09PU0@PS8/T1VePy6FWT0/v//9oUx0FIx0F81gA "Triangularity – Try It Online")
 
 **Details:** For each element in the given object, create a separate stack containing that element only and apply the given code. Once the execution finished, it appends the top of the created stack to a list. After each element is handled, the list is appended to the main stack.
+
+## 2. Filter 
+
+"Filter" is the operator that lets you remove the elements in a list that don't meet certain conditions.
+
+**Syntax:** It is represented by the character `F` and it bounded by `{`. So `F...{` runs `...` on a separate stack for each element of the iterable you filter, and removes those that yield a falsy result.
+
+**Details:** For each element in the given object, create a separate stack containing that element only and apply the given code. Once the execution finished, it appends the element to a list if the top of the created stack is truthy. After each element is handled, the list is appended to the main stack.
+
+-----
+
+Please note that control flow structures are not nestable.
