@@ -22,6 +22,14 @@
 
 **Syntax:** It is represented by the character `F` and it bounded by `{`. So `F...{` runs `...` on a separate stack for each element of the iterable you filter, and removes those that yield a falsy result.
 
+**Example:** Let's say that you are given a list of numbers as input, and you want to remove those that aren't higher than **6**. Then this code should work just fine for you:
+
+```
+..)..
+.IEF.
+)6<{.
+```
+
 **Details:** For each element in the given object, create a separate stack containing that element only and apply the given code. Once the execution finished, it appends the element to a list if the top of the created stack is truthy. After each element is handled, the list is appended to the main stack.
 
 -----
