@@ -15,7 +15,7 @@ Symbol|Function|Notes / Usage Rules
 `_`|Negative. Return **- n**.| –
 <code>`</code>|Cast to string. Return **str(n)**.| –
 `C`|Count the occurrences of **b** in **a**.| –
-`E`|Evaluate **n**. `eval()` in Python. | –
+`E`|Evaluate **n**. `ast.literal_eval` in Python. | –
 `I`|Input at index **n**.| Modular, 0-based.
 `J`|Join **a** with separator **b**.| –
 `L`|Length. Return **len(n)**.| –
@@ -24,7 +24,7 @@ Symbol|Function|Notes / Usage Rules
 `c`|Chr (from ASCII value to character). Push **chr(n)**.| Uses Python's built-in.
 `d`|Divisors.| Only includes positive divisors.
 `h`|Head. Return `b[:a % len(b)]`.| Modular, 0-based.
-`i`|Cast to int. Return **int(n)**.| –
+`i`|Read all STDIN.| –
 `l`|Return the indices of **b** where **a** occurs. | 0-based.
 `m`|Indexing. Return `b[a % len(b)]`.| Modular, 0-based.
 `o`|Ord (from character to ASCII value). Push **ord(n)**.| Uses Python's built-in.
