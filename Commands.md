@@ -15,7 +15,7 @@ Symbol|Function|Notes / Usage Rules
 `_`|Negative. Return **- n**.| –
 <code>`</code>|Cast to string. Return **str(n)**.| –
 `C`|Count the occurrences of **b** in **a**.| –
-`E`|Evaluate **n**. `ast.literal_eval` in Python. | –
+`E`|Evaluate **n**. `eval` in Python. | –
 `I`|Input at index **n**.| Modular, 0-based.
 `J`|Join **a** with separator **b**.| –
 `L`|Length. Return **len(n)**.| –
