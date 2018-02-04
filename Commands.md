@@ -23,14 +23,16 @@ Symbol|Function|Notes / Usage Rules
 `R`|Reverse. Push **n** reversed.| –
 `c`|Chr (from ASCII value to character). Push **chr(n)**.| Uses Python's built-in.
 `d`|Divisors.| Only includes positive divisors.
-`h`|Head. Return `b[:a % len(b)]`.| Modular, 0-based.
+`e`|Dumps all contents separately onto the stack.| – 
+`f`|Cast to an integer. Trims decimals.| –
+`h`|Head. Return `b[:a]`.| 0-based.
 `i`|Read all STDIN.| –
 `l`|Return the indices of **b** where **a** occurs. | 0-based.
 `m`|Indexing. Return `b[a % len(b)]`.| Modular, 0-based.
 `o`|Ord (from character to ASCII value). Push **ord(n)**.| Uses Python's built-in.
 `p`|Check whether **n** is prime.| –
 `r`|List the integers in the range **[b, a)**.| –
-`t`|Tail. Return `b[a % len(b):]`.| Modular, 0-based.
+`t`|Tail. Return `b[a:]`.| 0-based.
 `u`|Sum. Return the sum of **n**.| –
 `w`|Wrap into an array. Return **[n]**.| –
 
