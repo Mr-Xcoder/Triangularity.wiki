@@ -6,7 +6,6 @@ Symbol|Function|Notes / Usage Rules
 `"`|Begin and end a string literal.|The whole string must be on the same line. There cannot be any `"`s in a string literal.
 `)`|Push a **0** onto the stack.|Precedes an integer literal.
 `+`|Addition. Return **a + b**.| –
-`/`|Division. Return **b / a**.| –
 `<`|Check whether **b < a**.| –
 `=`|Check whether **b** equals **a**.| –
 `>`|Check whether **b > a**.| –
